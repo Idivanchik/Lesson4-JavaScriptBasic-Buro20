@@ -1,0 +1,44 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.prize {
+    width: 23%;
+    height: 150px;
+    margin-bottom: 2%;
+    margin-right: 2%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #388D90;
+    border-radius: 10px;
+}
+
+.prize__number {
+    text-align: center;
+}
+
+.prize:nth-child(4n) {
+    margin-right: 0;
+}  
+
+.button__block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.prize__result {
+    font-weight: 800;
+    font-size: large;
+    text-align: center;
+    margin-top: 2%;
+}
+
+.active {
+    background-color: coral;
+}
